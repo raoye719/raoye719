@@ -7,10 +7,13 @@
 ## 💼 技术栈
 - **编程语言**：Python、Java
 - **后端框架**：Spring Boot、Cloud
-- **数据库**：MySQL、PostgreSQL、Redis、Hbase
+- **数据库**：MySQL、Redis、Hbase
 - **DevOps**：Docker、Git、Linux、Nginx
 - **其他**：设计模式、RabbitMQ、Ai应用
 
+## 📁博客
+### 博客仓库
+- [GitHub链接](https://github.com/raoye719/Blog_migration)
 
 ## 🎯 目标
 - 成为后端开发工程师
