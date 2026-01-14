@@ -12,8 +12,9 @@
 - **其他**：设计模式、RabbitMQ、Ai应用
 
 ## 📁博客
-### 博客仓库
+### 博客仓库（近来没怎么更新，后续会抽出时间继续更新）
 - [GitHub链接](https://github.com/raoye719/Blog_migration)
+  
 
 ## 🎯 目标
 - 成为后端开发工程师
