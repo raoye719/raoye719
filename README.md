@@ -7,7 +7,7 @@
 ## 💼 技术栈
 - **编程语言**：Python、Java
 - **后端框架**：Spring Boot、Cloud
-- **数据库**：MySQL、Redis、Hbase
+- **数据库**：MySQL、Redis、Hbase、ElasticSearch
 - **DevOps**：Docker、Git、Linux、Nginx
 - **其他**：设计模式、RabbitMQ、Ai应用
 
@@ -17,5 +17,5 @@
   
 
 ## 🎯 目标
-- 成为后端开发工程师
+- 成为一个优秀的后端开发工程师
 - 持续学习新技术并且乐于分享
